@@ -1,0 +1,9 @@
+run_name,experiment,model,test_accuracy,flops_or_macs,trainable_params,save_path
+resnet_no_ls,baseline,resnet,0.9101,557.22 MMac,11173962,resnet_no_ls_baseline_resnet.pth
+resnet_ls,baseline,resnet,0.9116,557.22 MMac,11173962,resnet_ls_baseline_resnet.pth
+cnn_baseline,baseline,cnn,0.7463,6.28 MMac,545098,cnn_baseline.pth
+kd_cnn_ls_teacher,distill_cnn,cnn,0.7246,6.28 MMac,545098,kd_cnn_ls_teacher.pth
+transfer_freeze,transfer_resize_freeze,resnet,0.8093,1.82 GMac,5130,transfer_freeze_transfer_resize_freeze_resnet.pth
+transfer_finetune,transfer_conv_finetune,resnet,0.9459,27.33 GMac,11173962,transfer_finetune_transfer_conv_finetune_resnet.pth
+kd_mobilenet,distill_mobilenet,mobilenet,0.8902,96.16 MMac,2296922,kd_mobilenet_distill_mobilenet_mobilenet.pth
+kd_cnn,distill_cnn,cnn,0.737,6.28 MMac,545098,kd_cnn_distill_cnn_cnn.pth

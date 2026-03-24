@@ -1,0 +1,10 @@
+run_name,experiment,dataset,model,epochs,batch_size,learning_rate,label_smoothing,teacher_checkpoint,kd_alpha,kd_temperature,best_val_accuracy,flops_or_macs,trainable_params,save_path,history_path
+resnet_no_ls,baseline,cifar10,resnet,20,128,0.001,0.0,best_teacher_resnet.pth,0.7,4.0,0.9101,unavailable (install ptflops),11173962,resnet_no_ls_baseline_resnet.pth,results/resnet_no_ls_history.csv
+resnet_no_ls,baseline,cifar10,resnet,20,128,0.001,0.0,best_teacher_resnet.pth,0.7,4.0,0.9101,557.22 MMac,11173962,resnet_no_ls_baseline_resnet.pth,results/resnet_no_ls_history.csv
+resnet_ls,baseline,cifar10,resnet,20,128,0.001,0.1,best_teacher_resnet.pth,0.7,4.0,0.9116,557.22 MMac,11173962,resnet_ls_baseline_resnet.pth,results/resnet_ls_history.csv
+transfer_freeze,transfer_resize_freeze,cifar10,resnet,20,128,0.001,0.0,best_teacher_resnet.pth,0.7,4.0,0.8093,1.82 GMac,5130,transfer_freeze_transfer_resize_freeze_resnet.pth,results/transfer_freeze_history.csv
+transfer_finetune,transfer_conv_finetune,cifar10,resnet,20,128,0.001,0.0,best_teacher_resnet.pth,0.7,4.0,0.9459,27.33 GMac,11173962,transfer_finetune_transfer_conv_finetune_resnet.pth,results/transfer_finetune_history.csv
+kd_cnn,distill_cnn,cifar10,cnn,20,128,0.001,0.0,resnet_no_ls_baseline_resnet.pth,0.7,4.0,0.737,6.28 MMac,545098,kd_cnn_distill_cnn_cnn.pth,results/kd_cnn_history.csv
+kd_mobilenet,distill_mobilenet,cifar10,mobilenet,20,128,0.001,0.0,resnet_ls_baseline_resnet.pth,0.7,4.0,0.8902,96.16 MMac,2296922,kd_mobilenet_distill_mobilenet_mobilenet.pth,results/kd_mobilenet_history.csv
+cnn_baseline,baseline,cifar10,cnn,20,128,0.001,0.0,best_teacher_resnet.pth,0.7,4.0,0.7463,6.28 MMac,545098,cnn_baseline.pth,results/cnn_baseline_history.csv
+kd_cnn_ls_teacher,distill_cnn,cifar10,cnn,20,128,0.001,0.0,resnet_ls_baseline_resnet.pth,0.7,4.0,0.7246,6.28 MMac,545098,kd_cnn_ls_teacher.pth,results/kd_cnn_ls_teacher_history.csv
